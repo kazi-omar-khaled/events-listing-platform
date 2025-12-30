@@ -1,0 +1,129 @@
+/* Section */
+.location-section {
+  padding: 60px 40px;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+  max-width: 1440px;
+  margin: auto;
+}
+
+/* Header */
+.location-header {
+  margin: 0 auto 48px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.location-header h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.location-header p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* Cards layout */
+.location-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+.location-card {
+  position: relative;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Gradient overlay */
+.location-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.1)
+  );
+}
+
+/* Info */
+.location-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+}
+
+.location-info h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.location-info span {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* Arrow button */
+.arrow-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 18px;
+  backdrop-filter: blur(4px);
+}
+
+/* Hover effect */
+.location-card:hover .arrow-btn {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* ========================= */
+/* Responsive */
+/* ========================= */
+@media (max-width: 1024px) {
+  .location-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .location-section {
+    padding: 50px 16px;
+  }
+
+  .location-header h2 {
+    font-size: 26px;
+  }
+
+  .location-cards {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .location-card {
+    min-width: 260px;
+    height: 240px;
+    flex-shrink: 0;
+  }
+}

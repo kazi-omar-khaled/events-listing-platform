@@ -1,0 +1,101 @@
+/* Banner container */
+.banner {
+  width: 100%;
+  padding: 80px 20px;
+  background: linear-gradient(
+    135deg,
+    #4f46e5 0%,
+    #312e81 45%,
+    #020617 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Content */
+.banner-content {
+  max-width: 800px;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Title */
+.banner-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* Description */
+.banner-content p {
+  font-size: 18px;
+  color: #e5e7eb;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Buttons */
+.banner-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Button base */
+.btn {
+  min-width: 160px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Primary */
+.btn.primary {
+  background: #4f46e5;
+  border: none;
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background: #4338ca;
+}
+
+/* Secondary */
+.btn.secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+}
+
+.btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ========================= */
+/* Responsive */
+/* ========================= */
+@media (max-width: 768px) {
+  .banner {
+    padding: 60px 16px;
+  }
+
+  .banner-content h2 {
+    font-size: 30px;
+  }
+
+  .banner-content p {
+    font-size: 16px;
+  }
+
+  .banner-actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
